@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orbit Accounts</title>
+
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./">
+        <svg viewBox="0 0 48 48" width="34" height="34">
+          <circle
+            cx="24"
+            cy="24"
+            r="13"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="5"
+          />
+          <ellipse
+            cx="24"
+            cy="24"
+            rx="23"
+            ry="7"
+            transform="rotate(-40 24 24)"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+          />
+        </svg>
+        Orbit
+      </a>
+      <span class="header-label">Accounts</span>
+    </header>
+
+    <main>
+      <section class="panel" id="app"></section>
+    </main>
+
+    <footer>
+      <span>Orbit by Carbonslate</span>
+      <span>Accounts</span>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        OrbitAccounts.home();
+      });
+    </script>
+  </body>
+</html>
